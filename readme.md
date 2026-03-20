@@ -162,9 +162,9 @@ Protected routes require the JWT in the `Authorization` header: `Bearer <token>`
 
 ## 📬 Contact
 
-- **Email:** 100terry001@gmail.com 
-- **GitHub:** https://github.com/techteam92/IBKR_TradingBot 
-- **Whatsapp:** +1 (343) 512-7592  
+- **Email:** m.valladares.aidev@gmail.com 
+- **GitHub:** https://github.com/snow9351
+- **Whatsapp:** +81 70-4467-8860  
 
 
 ---
